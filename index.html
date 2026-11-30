@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive DOM Project</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #121216;
+      color: #f4f4f6;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      line-height: 1.5;
+    }
+
+    .panel {
+      background: #1d1d24;
+      border: 1px solid #32323d;
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    button {
+      background: #2b6cb0;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 0.55rem 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button.remove-btn {
+      background: #9b2c2c;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.85rem;
+    }
+
+    input {
+      background: #121216;
+      color: #f4f4f6;
+      border: 1px solid #4a4a58;
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+    }
+
+    .accent-preview {
+      display: inline-block;
+      margin-top: 0.75rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      border: 2px solid #4a5568;
+      background: #252530;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .accent-active {
+      transform: scale(1.03);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 1rem;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #252530;
+      border: 1px solid #383846;
+      border-radius: 6px;
+      padding: 0.6rem 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Interactive DOM Lab</h1>
+
+  <section class="panel">
+    <h2>1. Button Content Update</h2>
+    <p id="status-message">Current mode: Standard Study Session</p>
+    <button id="toggle-mode-btn" type="button">Switch Mode</button>
+  </section>
+
+  <section class="panel">
+    <h2>2. Live Style on Input</h2>
+    <label for="accent-input">Type a color or word (e.g., teal, gold, coral, focus):</label>
+    <br>
+    <input id="accent-input" type="text" placeholder="Start typing...">
+    <div id="accent-preview" class="accent-preview">Live Preview Badge</div>
+  </section>
+
+  <section class="panel">
+    <h2>3. Dynamic Item List</h2>
+    <label for="item-input">New item:</label>
+    <input id="item-input" type="text" placeholder="Add a task or note...">
+    <button id="add-item-btn" type="button">Add Item</button>
+    <ul id="item-list"></ul>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
